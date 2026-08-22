@@ -1,0 +1,7 @@
+# Replace rc.example.com with your domain (A record → VM public IP).
+# Caddy obtains Let's Encrypt certs automatically.
+
+rc.example.com {
+	encode zstd gzip
+	reverse_proxy 127.0.0.1:3000
+}

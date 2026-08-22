@@ -1,0 +1,25 @@
+# Dependencies / build
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Env & local data
+.env
+.env.*
+!.env.example
+data/
+*.sqlite
+*.sqlite-journal
+
+# Secrets
+*firebase*.json
+!firebase*.example.json
+*.pem
+*.key
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+*.log

@@ -1,0 +1,20 @@
+[Unit]
+Description=Remote Control Server
+Documentation=https://github.com/
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=rc
+Group=rc
+WorkingDirectory=/opt/rc-server
+EnvironmentFile=/opt/rc-server/.env
+ExecStart=/usr/bin/node dist/main.js
+Restart=always
+RestartSec=3
+# Soft limits for Socket.IO + JPEG frames
+LimitNOFILE=65535
+
+[Install]
+WantedBy=multi-user.target
